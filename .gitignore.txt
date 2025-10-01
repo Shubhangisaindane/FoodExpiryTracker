@@ -1,0 +1,19 @@
+# NetBeans/Java ignores
+nbproject/private/
+build/
+dist/
+*.class
+*.jar
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Logs
+*.log

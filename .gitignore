@@ -1,0 +1,43 @@
+# NetBeans specific files
+nbproject/private/
+build/
+dist/
+nbbuild/
+*.class
+*.jar
+*.war
+*.ear
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE/editor files
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*.orig
+
+# Database files (optional, if you have local DB files)
+*.db
+*.sqlite
+*.h2.db
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+
+# Ignore .classpath and .project if you imported from Eclipse
+.classpath
+.project
+.settings/
